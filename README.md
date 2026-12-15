@@ -28,4 +28,4 @@ Go to the releases tab and download "zm_bots_wip"
 
 Then press Win+R on you're keyboard and copy and paste this "%localappdata%\Plutonium\storage\t6\mods" (Without quotation marks)
 
-Then once you've extracted "zm_bots_wip" put It Into "zm_bots_wip" Into "Plutonium\storage\t6\mods" then launch the game and select "mods" In the main menu find "ZM Bots (WIP)" click on It and press the Tilda key on you're keyboard and type "set zm_bots 4" Into console (without quotation marks) then load Into any BO2 map and you're done
+Then once you've extracted "zm_bots_wip" put It Into "Plutonium\storage\t6\mods" then launch the game and select "mods" In the main menu find "ZM Bots (WIP)" click on It and press the Tilda key on you're keyboard and type "set zm_bots 4" Into console (without quotation marks) then load Into any BO2 map and you're done
